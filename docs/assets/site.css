@@ -491,3 +491,10 @@ h2 em, h3 em { font-style: normal !important; color: inherit !important; }
   font-size: 14px !important;
   font-weight: 500 !important;
 }
+
+/* Photos de chantier de Built Assets (30/11/2026) : filtre « En cours » et galeries légendées */
+.section:has(.filtres input[value="en-cours"]:checked) .carte:not([data-cat="en-cours"]) { display: none; }
+.galerie--legendes figure:has(figcaption) { aspect-ratio: auto; overflow: visible; background: none; }
+.galerie--legendes figure:has(figcaption) img { aspect-ratio: 4 / 3; height: auto; display: block; background: var(--sauge-voile); }
+.galerie--legendes figure:first-child:has(figcaption) img { aspect-ratio: 16 / 8; }
+.galerie--legendes figcaption { text-align: left; }
